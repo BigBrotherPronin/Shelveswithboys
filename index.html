@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shelf Builder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Shelf Builder</h1>
+            <p class="subtitle">Create your perfect shelf</p>
+        </header>
+
+        <main>
+            <div class="shelf-container">
+                <div id="shelf-stack">
+                    <!-- Shelf units will be added here -->
+                </div>
+                <div class="shelf-base">
+                    <img src="assets/shelfbase.png" alt="Shelf Base">
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="remove-shelf" class="btn btn-remove" disabled>
+                    <span class="btn-icon">−</span>
+                    <span class="btn-text">Remove Shelf</span>
+                </button>
+                <div class="shelf-counter">
+                    <span id="shelf-count">0</span>
+                    <span class="counter-label">/ 5 shelves</span>
+                </div>
+                <button id="add-shelf" class="btn btn-add">
+                    <span class="btn-icon">+</span>
+                    <span class="btn-text">Add Shelf</span>
+                </button>
+            </div>
+        </main>
+
+        <footer>
+            <p>Embrace the beauty of simplicity</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
