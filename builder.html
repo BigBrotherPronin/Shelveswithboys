@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shelf Builder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="builder-page">
+    <div class="layout-wrapper">
+        <!-- Left Controls -->
+        <div class="left-controls">
+            <button id="add-shelf" class="btn btn-add">
+                <span class="btn-icon">+</span>
+                <span class="btn-text">Add Shelf</span>
+            </button>
+            <button id="remove-shelf" class="btn btn-remove" disabled>
+                <span class="btn-icon">−</span>
+                <span class="btn-text">Remove Shelf</span>
+            </button>
+        </div>
+
+        <!-- Center White Container -->
+        <div class="container">
+            <header>
+                <a href="index.html" class="back-link">← Home</a>
+                <h1>Shelf Builder</h1>
+                <p class="subtitle">Create your perfect shelf</p>
+            </header>
+
+            <!-- Wall Color Selector -->
+            <div class="wall-selector">
+                <label class="wall-label">Wall Color</label>
+                <div class="wall-swatches">
+                    <button class="wall-swatch active" data-color="#F9F8F3" title="Rice Paper" style="background-color: #F9F8F3;"></button>
+                    <button class="wall-swatch" data-color="#E6E2DD" title="Limewash" style="background-color: #E6E2DD;"></button>
+                    <button class="wall-swatch" data-color="#D8E0D6" title="Dried Sage" style="background-color: #D8E0D6;"></button>
+                    <button class="wall-swatch" data-color="#E0DCD0" title="Warm Clay" style="background-color: #E0DCD0;"></button>
+                    <button class="wall-swatch" data-color="#C4B5A0" title="Taupe" style="background-color: #C4B5A0;"></button>
+                </div>
+            </div>
+
+            <main>
+                <div class="shelf-display-area">
+                    <div class="shelf-container">
+                        <div id="shelf-stack">
+                            <!-- Shelf units will be added here -->
+                        </div>
+                        <div class="shelf-base">
+                            <img src="assets/shelfbase.png" alt="Shelf Base">
+                        </div>
+                    </div>
+                </div>
+                <div class="shelf-counter">
+                    <span id="shelf-count">0</span>
+                    <span class="counter-label">/ 5 shelves</span>
+                </div>
+            </main>
+
+            <footer>
+                <p>Embrace the beauty of simplicity</p>
+            </footer>
+        </div>
+
+        <!-- Right Price Display -->
+        <div class="right-price">
+            <div class="price-display">
+                <div class="price-label">Total Price</div>
+                <div class="price-amount">$<span id="price">350</span></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

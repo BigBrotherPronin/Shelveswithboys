@@ -3,48 +3,88 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shelf Builder</title>
+    <title>Shelf - Build Your Perfect Space</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-    <div class="container">
-        <header>
-            <h1>Shelf Builder</h1>
-            <p class="subtitle">Create your perfect shelf</p>
-        </header>
-
-        <main>
-            <div class="shelf-container">
-                <div id="shelf-stack">
-                    <!-- Shelf units will be added here -->
-                </div>
-                <div class="shelf-base">
-                    <img src="assets/shelfbase.png" alt="Shelf Base">
+<body class="landing-page">
+    <div class="landing-container">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="geometric-accent"></div>
+                <h1 class="hero-title">
+                    <span class="title-line">Build Your</span>
+                    <span class="title-line">Perfect Shelf</span>
+                </h1>
+                <p class="hero-subtitle">Where form meets function in perfect harmony</p>
+                <div class="cta-container">
+                    <a href="builder.html" class="cta-button">
+                        <span>Start Creating</span>
+                        <span class="arrow">→</span>
+                    </a>
                 </div>
             </div>
-
-            <div class="controls">
-                <button id="remove-shelf" class="btn btn-remove" disabled>
-                    <span class="btn-icon">−</span>
-                    <span class="btn-text">Remove Shelf</span>
-                </button>
-                <div class="shelf-counter">
-                    <span id="shelf-count">0</span>
-                    <span class="counter-label">/ 5 shelves</span>
-                </div>
-                <button id="add-shelf" class="btn btn-add">
-                    <span class="btn-icon">+</span>
-                    <span class="btn-text">Add Shelf</span>
-                </button>
+            <div class="hero-visual">
+                <div class="circle-accent circle-1"></div>
+                <div class="circle-accent circle-2"></div>
+                <div class="line-accent line-1"></div>
+                <div class="line-accent line-2"></div>
             </div>
-        </main>
+        </section>
 
-        <footer>
+        <!-- Features Section -->
+        <section class="features">
+            <div class="feature">
+                <div class="feature-icon">
+                    <div class="icon-shape"></div>
+                </div>
+                <h3>Simple Design</h3>
+                <p>Embrace minimalism with clean lines and natural materials</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">
+                    <div class="icon-shape"></div>
+                </div>
+                <h3>Custom Build</h3>
+                <p>Add up to 5 shelves to create your ideal configuration</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">
+                    <div class="icon-shape"></div>
+                </div>
+                <h3>Fair Pricing</h3>
+                <p>Transparent pricing starting at $350 for the base</p>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about">
+            <div class="about-content">
+                <div class="decorative-line"></div>
+                <h2>Crafted with Care</h2>
+                <p>Each shelf is a testament to the beauty of imperfection, where natural wood grain tells its own story. Our Nordic-inspired design philosophy celebrates simplicity, functionality, and the quiet elegance of everyday objects.</p>
+                <div class="stats">
+                    <div class="stat">
+                        <span class="stat-number">5</span>
+                        <span class="stat-label">max shelves</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">$200</span>
+                        <span class="stat-label">per shelf</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">∞</span>
+                        <span class="stat-label">possibilities</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="landing-footer">
             <p>Embrace the beauty of simplicity</p>
         </footer>
     </div>
-
-    <script src="script.js"></script>
 </body>
 </html>
 
